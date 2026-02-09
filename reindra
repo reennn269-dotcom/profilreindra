@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Profil Diri</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #3498db, #2c3e50);
+        }
+
+        .container {
+            width: 85%;
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #3498db;
+            margin-bottom: 15px;
+        }
+
+        .header h1 {
+            color: #2c3e50;
+        }
+
+        .header p {
+            color: #555;
+            margin-top: 5px;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section h2 {
+            border-bottom: 2px solid #3498db;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+            color: #3498db;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 10px;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+        }
+
+        .skill-bar {
+            background: #ddd;
+            border-radius: 20px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+
+        .skill-level {
+            height: 10px;
+            background: #3498db;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #777;
+        }
+
+        @media(max-width: 600px){
+            .container {
+                width: 95%;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <!-- GANTI foto.jpg dengan nama foto kamu -->
+            <img src="foto.jpg" alt="Foto Profil" class="profile-img">
+            <h1>Rendra Pratama</h1>
+            <p>Web Developer | Pelajar IT</p>
+            <p>Email: rendra@email.com | HP: 0812-xxxx-xxxx</p>
+        </div>
+
+        <div class="section">
+            <h2>Tentang Saya</h2>
+            <p>Saya adalah pelajar yang memiliki minat di bidang teknologi dan pengembangan website. Saya senang belajar hal baru dan siap berkembang di dunia IT.</p>
+        </div>
+
+        <div class="section">
+            <h2>Pendidikan</h2>
+            <ul>
+                <li><strong>SMK Negeri 1</strong> - Rekayasa Perangkat Lunak (2023 - Sekarang)</li>
+                <li><strong>SMP Negeri 2</strong> (2020 - 2023)</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Keahlian</h2>
+            <p>HTML</p>
+            <div class="skill-bar">
+                <div class="skill-level" style="width:90%"></div>
+            </div>
+
+            <p>CSS</p>
+            <div class="skill-bar">
+                <div class="skill-level" style="width:80%"></div>
+            </div>
+
+            <p>JavaScript</p>
+            <div class="skill-bar">
+                <div class="skill-level" style="width:70%"></div>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2026 Rendra Pratama
+        </div>
+    </div>
+
+</body>
+</html>
